@@ -1,0 +1,14 @@
+&lt;svg width="200" height="200" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%"&gt;
+      &lt;stop offset="0%" style="stop-color:#00008B;stop-opacity:1" /&gt;
+      &lt;stop offset="100%" style="stop-color:#FFD700;stop-opacity:1" /&gt;
+    &lt;/linearGradient&gt;
+  &lt;/defs&gt;
+  &lt;path d="M50 50 L150 50 L150 120 L100 150 L50 120 Z" fill="url(#grad2)" /&gt;
+  &lt;text x="100" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#FFD700" font-weight="bold"&gt;OOA&lt;/text&gt;
+  &lt;text x="100" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#00008B"&gt;Omega Optimum Arena&lt;/text&gt;
+  &lt;path d="M60 60 L140 60" stroke="#FFD700" stroke-width="2" /&gt;
+  &lt;path d="M60 70 L140 70" stroke="#FFD700" stroke-width="2" /&gt;
+  &lt;path d="M60 80 L140 80" stroke="#FFD700" stroke-width="2" /&gt;
+&lt;/svg&gt;
